@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Long Zhuo seal monogram">
+  <defs>
+    <linearGradient id="gold" x1="12" y1="8" x2="53" y2="56" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fff1ad"/>
+      <stop offset="0.45" stop-color="#f0c95d"/>
+      <stop offset="1" stop-color="#a96f1d"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="32" fill="#080808"/>
+  <circle cx="32" cy="32" r="25" fill="none" stroke="#8b6424" stroke-width="1.2"/>
+  <circle cx="32" cy="32" r="21" fill="none" stroke="url(#gold)" stroke-opacity=".75" stroke-width="1.4"/>
+  <path d="M18 19v26h11" fill="none" stroke="url(#gold)" stroke-width="4.5" stroke-linecap="square"/>
+  <path d="M35 19h12L35 45h12" fill="none" stroke="url(#gold)" stroke-width="4.5" stroke-linecap="square"/>
+  <circle cx="10" cy="32" r="1.4" fill="#f0c95d"/>
+  <circle cx="54" cy="32" r="1.4" fill="#f0c95d"/>
+</svg>
